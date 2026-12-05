@@ -1,5 +1,12 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//BTVWeather//EN
-
+BEGIN:VEVENT
+UID:7a25ce01a7dc051a0296dd7e8093c57059e40adc8f63e4fa2fdca42a367de179@btv-weather
+DTSTAMP:20261205T180600Z
+DTSTART:20261207T000000Z
+DTEND:20261207T120000Z
+SUMMARY:Wind Advisory - Northern St. Lawrence\; Northern Franklin\; Eastern Clinton\; Southeastern St. Lawrence\; Southern Franklin\; Western Clinton\; Western Essex\; Eastern Essex\; Southwestern St. Lawrence\; Grand Isle\; Western Franklin\; Orleans\; Western Chittenden\; Lamoille\; Eastern Franklin\; Eastern Chittenden
+DESCRIPTION:Wind Advisory issued December 5 at 1:06PM EST until December 7 at 7:00AM EST by NWS Burlington VT\nArea: Northern St. Lawrence\; Northern Franklin\; Eastern Clinton\; Southeastern St. Lawrence\; Southern Franklin\; Western Clinton\; Western Essex\; Eastern Essex\; Southwestern St. Lawrence\; Grand Isle\; Western Franklin\; Orleans\; Western Chittenden\; Lamoille\; Eastern Franklin\; Eastern Chittenden\nStarts: 2026-12-06T19:00:00-05:00\nEnds: 2026-12-07T07:00:00-05:00\n\nSummary:\n* WHAT...South winds 20 to 30 mph with gusts 45 to 55 mph expected.\n\n* WHERE...Portions of northern New York and northern Vermont.\n\n* WHEN...From 7 PM Sunday to 7 AM EST Monday.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.\n\n* ADDITIONAL DETAILS...Highest gusts will be across higher\nelevations\, along the shores of Lake Champlain in the northern\nChamplain Valley\, and along the Highway 11 corridor in northern New\nYork.\n\nInstructions:\nWinds this strong can make driving difficult\, especially for high\nprofile vehicles. Use extra caution.\n\nSecure outdoor objects.
+END:VEVENT
 END:VCALENDAR
