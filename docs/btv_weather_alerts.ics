@@ -2,11 +2,11 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//BTVWeather//EN
 BEGIN:VEVENT
-UID:e6f87d359db0092e9b978e6eda025447dcd053e4102ed65b7d2d1f98af32f88b@btv-weather
-DTSTAMP:20261206T222500Z
-DTSTART:20261207T000000Z
+UID:6e2e3d449ab4efa4c766e062492c0385fd83741d7539322a8b2e1c6a0d4c355c@btv-weather
+DTSTAMP:20261207T062700Z
+DTSTART:20261207T062700Z
 DTEND:20261207T120000Z
-SUMMARY:Wind Advisory - Eastern Clinton\; Western Essex\; Eastern Essex\; Grand Isle\; Western Franklin\; Orleans\; Western Chittenden\; Lamoille\; Eastern Franklin\; Eastern Chittenden
-DESCRIPTION:Wind Advisory issued December 6 at 5:25PM EST until December 7 at 7:00AM EST by NWS Burlington VT\nArea: Eastern Clinton\; Western Essex\; Eastern Essex\; Grand Isle\; Western Franklin\; Orleans\; Western Chittenden\; Lamoille\; Eastern Franklin\; Eastern Chittenden\nStarts: 2026-12-06T19:00:00-05:00\nEnds: 2026-12-07T07:00:00-05:00\n\nSummary:\n* WHAT...South winds 20 to 30 mph with gusts 45 to 55 mph expected.\n\n* WHERE...Portions of northern New York and northern Vermont.\n\n* WHEN...Until 7 AM EST Monday.\n\n* IMPACTS...Gusty winds will blow around unsecured objects\, including\noutdoor holiday decorations. Tree limbs could be blown down and a\nfew power outages may result.\n\n* ADDITIONAL DETAILS...Highest gusts will occur mainly between\nmidnight and 6 AM especially across higher elevations\, along the\nshores of Lake Champlain in the northern Champlain Valley\, and\nalong the Highway 11 corridor in northern New York.\n\nInstructions:\nWinds this strong can make driving difficult\, especially for high\nprofile vehicles. Use extra caution.\n\nSecure outdoor objects.
+SUMMARY:Wind Advisory - Eastern Clinton\; Western Essex\; Eastern Essex\; Grand Isle\; Western Franklin\; Orleans\; Western Chittenden\; Lamoille\; Eastern Franklin\; Eastern Chittenden\; Eastern Addison
+DESCRIPTION:Wind Advisory issued December 7 at 1:27AM EST until December 7 at 7:00AM EST by NWS Burlington VT\nArea: Eastern Clinton\; Western Essex\; Eastern Essex\; Grand Isle\; Western Franklin\; Orleans\; Western Chittenden\; Lamoille\; Eastern Franklin\; Eastern Chittenden\; Eastern Addison\nStarts: 2026-12-07T01:27:00-05:00\nEnds: 2026-12-07T07:00:00-05:00\n\nSummary:\n* WHAT...South winds 20 to 30 mph with gusts 45 to 55 mph expected.\n\n* WHERE...Portions of northern New York and northern Vermont.\n\n* WHEN...Until 7 AM EST this morning.\n\n* IMPACTS...Gusty winds will blow around unsecured objects\, including\noutdoor holiday decorations. Tree limbs could be blown down and a\nfew power outages may result.\n\n* ADDITIONAL DETAILS...Highest gusts will occur across higher\nelevations and along the shores of Lake Champlain in the northern\nChamplain Valley.\n\nInstructions:\nWinds this strong can make driving difficult\, especially for high\nprofile vehicles. Use extra caution.\n\nSecure outdoor objects.
 END:VEVENT
 END:VCALENDAR
