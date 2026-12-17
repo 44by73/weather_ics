@@ -1,12 +1,5 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//BTVWeather//EN
-BEGIN:VEVENT
-UID:987270065cda271d16b1d655d84d857abe302e340e3879c7b7422732bc39d0e6@btv-weather
-DTSTAMP:20261216T154400Z
-DTSTART:20261216T154400Z
-DTEND:20261217T000000Z
-SUMMARY:Special Weather Statement - Western Franklin\; Western Chittenden\; Western Addison\; Western Rutland
-DESCRIPTION:Special Weather Statement issued December 16 at 10:44AM EST by NWS Burlington VT\nArea: Western Franklin\; Western Chittenden\; Western Addison\; Western Rutland\nStarts: 2026-12-16T10:44:00-05:00\nEnds: 2026-12-16T19:00:00-05:00\n\nSummary:\nA mix of rain and snow is expected to transition to all snow by\nearly this afternoon across the Champlain Valley. Periods of\nlight to locally moderate snow are anticipated between 1 PM and 7\nPM\, with snowfall rates near one inch per hour and visibilities\nbelow 1 mile at times. Road conditions are expected to quickly\ndeteriorate by the evening commute\, especially as temperatures\nfall below freezing by sunset.\n\nInstructions:\nSnow covered and icy roads are expected to develop\, producing\nhazardous travel conditions\, especially during the evening\ncommute. If you must travel\, please use caution and allow extra\ntime to reach your destination.
-END:VEVENT
+
 END:VCALENDAR
