@@ -1,5 +1,12 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//BTVWeather//EN
-
+BEGIN:VEVENT
+UID:052b7853a5f4ba4758df3b8552fac83f8ffc6dae4f0b66717bc975cb97ea36c5@btv-weather
+DTSTAMP:20261216T235900Z
+DTSTART:20261216T235900Z
+DTEND:20261217T030000Z
+SUMMARY:Special Weather Statement - Western Franklin\; Western Chittenden\; Western Addison\; Western Rutland
+DESCRIPTION:Special Weather Statement issued December 16 at 6:59PM EST by NWS Burlington VT\nArea: Western Franklin\; Western Chittenden\; Western Addison\; Western Rutland\nStarts: 2026-12-16T18:59:00-05:00\nEnds: 2026-12-16T22:00:00-05:00\n\nSummary:\nRoad temperatures have now fallen below freezing\, resulting in a\ncombination of icy and snowy surfaces. Even after light snow\nwinds down\, treacherous conditions will be remain possible as\ntemperatures continue to fall.\n\nInstructions:\nSnow covered and icy roads are producing hazardous travel conditions\nthis evening. If you must travel\, please use caution and allow\nextra time to reach your destination.
+END:VEVENT
 END:VCALENDAR
