@@ -1,5 +1,12 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//BTVWeather//EN
-
+BEGIN:VEVENT
+UID:51d135afad1e4c5b2d0e9d8a22d5b6e979cd5dbac5d1ee60c3321debc211c49e@btv-weather
+DTSTAMP:20261217T070200Z
+DTSTART:20261217T070200Z
+DTEND:20261217T140000Z
+SUMMARY:Special Weather Statement - Northern St. Lawrence\; Northern Franklin\; Eastern Clinton\; Southeastern St. Lawrence\; Southern Franklin\; Western Clinton\; Western Essex\; Eastern Essex\; Southwestern St. Lawrence\; Grand Isle\; Western Franklin\; Orleans\; Essex\; Western Chittenden\; Lamoille\; Caledonia\; Washington\; Western Addison\; Orange\; Western Rutland\; Eastern Franklin\; Eastern Chittenden\; Eastern Addison\; Eastern Rutland\; Western Windsor\; Eastern Windsor
+DESCRIPTION:Special Weather Statement issued December 17 at 2:02AM EST by NWS Burlington VT\nArea: Northern St. Lawrence\; Northern Franklin\; Eastern Clinton\; Southeastern St. Lawrence\; Southern Franklin\; Western Clinton\; Western Essex\; Eastern Essex\; Southwestern St. Lawrence\; Grand Isle\; Western Franklin\; Orleans\; Essex\; Western Chittenden\; Lamoille\; Caledonia\; Washington\; Western Addison\; Orange\; Western Rutland\; Eastern Franklin\; Eastern Chittenden\; Eastern Addison\; Eastern Rutland\; Western Windsor\; Eastern Windsor\nStarts: 2026-12-17T02:02:00-05:00\nEnds: 2026-12-17T09:00:00-05:00\n\nSummary:\nThe snowfall from yesterday and dropping temperatures overnight\nhave lead to slick and icy road conditions\, especially in areas\nthat received the heaviest snowfall. These conditions may make\nfor a slippery and potentially hazardous morning commute.\n\nInstructions:\nSlick and icy roads may produce hazardous travel conditions this\nmorning. If you must travel\, please use caution and allow extra\ntime to reach your destination.\n\nUse caution during the morning commute and if you can\, consider\ndelaying your commute until mid-morning allowing sunshine\, milder\ntemperatures\, and road treatment to improve road conditions.
+END:VEVENT
 END:VCALENDAR
