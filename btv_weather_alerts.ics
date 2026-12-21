@@ -1,12 +1,5 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//BTVWeather//EN
-BEGIN:VEVENT
-UID:ca5b60bf8ce725b02cad06d76fc704a8c696de11c1b1d04d1859a816c45a166d@btv-weather
-DTSTAMP:20261221T075500Z
-DTSTART:20261221T075500Z
-DTEND:20261221T140000Z
-SUMMARY:Special Weather Statement - Northern St. Lawrence\; Northern Franklin\; Eastern Clinton\; Southeastern St. Lawrence\; Southern Franklin\; Western Clinton\; Western Essex\; Eastern Essex\; Southwestern St. Lawrence\; Grand Isle\; Western Franklin\; Orleans\; Essex\; Western Chittenden\; Lamoille\; Caledonia\; Washington\; Western Addison\; Orange\; Western Rutland\; Eastern Franklin\; Eastern Chittenden\; Eastern Addison\; Eastern Rutland\; Western Windsor\; Eastern Windsor
-DESCRIPTION:Special Weather Statement issued December 21 at 2:55AM EST by NWS Burlington VT\nArea: Northern St. Lawrence\; Northern Franklin\; Eastern Clinton\; Southeastern St. Lawrence\; Southern Franklin\; Western Clinton\; Western Essex\; Eastern Essex\; Southwestern St. Lawrence\; Grand Isle\; Western Franklin\; Orleans\; Essex\; Western Chittenden\; Lamoille\; Caledonia\; Washington\; Western Addison\; Orange\; Western Rutland\; Eastern Franklin\; Eastern Chittenden\; Eastern Addison\; Eastern Rutland\; Western Windsor\; Eastern Windsor\nStarts: 2026-12-21T02:55:00-05:00\nEnds: 2026-12-21T09:00:00-05:00\n\nSummary:\nWidespread snowfall will continue to overspread the region this\nmorning\, which will lead to slippery roads and hazardous travel\nconditions. Total snowfall amounts will generally be between 1 and\n3 inches\, with locally higher amounts across the higher terrain.\nSnowfall rates of 0.5 to 1.0 inches will be likely between 5AM to\n10 AM. Slick roads and reduced visibilities from snow will impact\nthe morning commute.\n\nInstructions:\nSnow covered and slippery roads will produce hazardous travel\nconditions this morning. If you must travel\, please use caution\nand allow extra time to reach your destination.\n\nConditions can deteriorate rapidly in winter weather situations.\nBe prepared for snow covered roads. Slow down and allow extra\ntime.
-END:VEVENT
+
 END:VCALENDAR
