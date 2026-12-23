@@ -2,11 +2,11 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//BTVWeather//EN
 BEGIN:VEVENT
-UID:05d6b17e5f438470761f84935f17880ee7f572b234bab26a8391ee7361da44d0@btv-weather
-DTSTAMP:20261222T171600Z
+UID:748577e5380af38125c8b7dd43a83370d323809139cd4f8a297070e38c44ca10@btv-weather
+DTSTAMP:20261223T055400Z
 DTSTART:20261224T000000Z
 DTEND:20261224T210000Z
-SUMMARY:Wind Advisory - Eastern Clinton\; Eastern Essex\; Grand Isle\; Western Franklin\; Orleans\; Western Chittenden\; Western Addison\; Western Rutland
-DESCRIPTION:Wind Advisory issued December 22 at 12:16PM EST until December 24 at 4:00PM EST by NWS Burlington VT\nArea: Eastern Clinton\; Eastern Essex\; Grand Isle\; Western Franklin\; Orleans\; Western Chittenden\; Western Addison\; Western Rutland\nStarts: 2026-12-23T19:00:00-05:00\nEnds: 2026-12-24T16:00:00-05:00\n\nSummary:\n* WHAT...Southeast winds 15 to 25 mph with gusts up to 50 mph\nexpected.\n\n* WHERE...The Champlain Valley of Vermont and New York.\n\n* WHEN...From 7 PM Wednesday to 4 PM EST Thursday.\n\n* IMPACTS...Gusty winds will blow around unsecured objects\, including\noutdoor holiday decorations. Tree limbs could be blown down and a\nfew power outages may result.\n\n* ADDITIONAL DETAILS...The strongest winds are expected between 4 AM\nand 2 PM on Thursday.\n\nInstructions:\nWinds this strong can make driving difficult\, especially for high\nprofile vehicles. Use extra caution.\n\nSecure outdoor objects.
+SUMMARY:Wind Advisory - Northern St. Lawrence\; Eastern Clinton\; Southeastern St. Lawrence\; Eastern Essex\; Southwestern St. Lawrence\; Grand Isle\; Western Franklin\; Orleans\; Western Chittenden\; Western Addison\; Western Rutland\; Eastern Addison\; Eastern Rutland
+DESCRIPTION:Wind Advisory issued December 23 at 12:54AM EST until December 24 at 4:00PM EST by NWS Burlington VT\nArea: Northern St. Lawrence\; Eastern Clinton\; Southeastern St. Lawrence\; Eastern Essex\; Southwestern St. Lawrence\; Grand Isle\; Western Franklin\; Orleans\; Western Chittenden\; Western Addison\; Western Rutland\; Eastern Addison\; Eastern Rutland\nStarts: 2026-12-23T19:00:00-05:00\nEnds: 2026-12-24T16:00:00-05:00\n\nSummary:\n* WHAT...Southeast winds 20 to 30 mph with gusts 40 to 55 mph\nexpected.\n\n* WHERE...In New York\, Saint Lawrence County and Champlain Valley. In\nVermont\, the Western Slopes of the central and southern Green\nMountains\, Champlain Valley\, and Orleans County.\n\n* WHEN...From 7 PM this evening to 4 PM EST Thursday.\n\n* IMPACTS...Gusty winds will blow around unsecured objects\, including\noutdoor holiday decorations. Tree limbs could be blown down and a\nfew power outages may result.\n\n* ADDITIONAL DETAILS...The strongest winds are expected between 3 AM\nand 1 PM on Thursday.\n\nInstructions:\nWinds this strong can make driving difficult\, especially for high\nprofile vehicles. Use extra caution.\n\nSecure outdoor objects.
 END:VEVENT
 END:VCALENDAR
