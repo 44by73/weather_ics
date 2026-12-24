@@ -2,11 +2,11 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//BTVWeather//EN
 BEGIN:VEVENT
-UID:4fee45c6cfe9dcfe40864f135bddffc80e8b6cfb5b095e6a3f34e928fc3c1630@btv-weather
-DTSTAMP:20261223T181000Z
-DTSTART:20261224T000000Z
+UID:b858dfb916d7a8121aa68ca4602be60dff9e257fc2b1251d16708315d53c996a@btv-weather
+DTSTAMP:20261224T061200Z
+DTSTART:20261224T061200Z
 DTEND:20261224T210000Z
 SUMMARY:Wind Advisory - Northern St. Lawrence\; Eastern Clinton\; Southeastern St. Lawrence\; Eastern Essex\; Southwestern St. Lawrence\; Grand Isle\; Western Franklin\; Orleans\; Western Chittenden\; Washington\; Western Addison\; Western Rutland\; Eastern Addison\; Eastern Rutland
-DESCRIPTION:Wind Advisory issued December 23 at 1:10PM EST until December 24 at 4:00PM EST by NWS Burlington VT\nArea: Northern St. Lawrence\; Eastern Clinton\; Southeastern St. Lawrence\; Eastern Essex\; Southwestern St. Lawrence\; Grand Isle\; Western Franklin\; Orleans\; Western Chittenden\; Washington\; Western Addison\; Western Rutland\; Eastern Addison\; Eastern Rutland\nStarts: 2026-12-23T19:00:00-05:00\nEnds: 2026-12-24T16:00:00-05:00\n\nSummary:\n* WHAT...Southeast winds 20 to 30 mph with gusts 45 to 55 mph\nexpected.\n\n* WHERE...Saint Lawrence County in New York\, as well as the Champlain\nValley\, the Western Slopes of the central and southern Green\nMountains\, and Washington and Orleans counties.\n\n* WHEN...From 7 PM this evening to 4 PM EST Thursday.\n\n* IMPACTS...Gusty winds will blow around unsecured objects\, including\noutdoor holiday decorations. Tree limbs could be blown down and a\nfew power outages may result.\n\n* ADDITIONAL DETAILS...The strongest winds are expected between 4 AM\nand 2 PM on Thursday.\n\nInstructions:\nWinds this strong can make driving difficult\, especially for high\nprofile vehicles. Use extra caution.\n\nSecure outdoor objects.
+DESCRIPTION:Wind Advisory issued December 24 at 1:12AM EST until December 24 at 4:00PM EST by NWS Burlington VT\nArea: Northern St. Lawrence\; Eastern Clinton\; Southeastern St. Lawrence\; Eastern Essex\; Southwestern St. Lawrence\; Grand Isle\; Western Franklin\; Orleans\; Western Chittenden\; Washington\; Western Addison\; Western Rutland\; Eastern Addison\; Eastern Rutland\nStarts: 2026-12-24T01:12:00-05:00\nEnds: 2026-12-24T16:00:00-05:00\n\nSummary:\n* WHAT...Southeast winds 20 to 30 mph with gusts 45 to 55 mph\nexpected.\n\n* WHERE...Saint Lawrence County in New York\, as well as the Champlain\nValley\, the Western Slopes of the central and southern Green\nMountains\, and Washington and Orleans counties.\n\n* WHEN...Until 4 PM EST this afternoon.\n\n* IMPACTS...Gusty winds will blow around unsecured objects\, including\noutdoor holiday decorations. Tree limbs could be blown down and\nscattered power outages may result.\n\n* ADDITIONAL DETAILS...The strongest winds are expected after 8 AM in\nmost locations.\n\nInstructions:\nWinds this strong can make driving difficult\, especially for high\nprofile vehicles. Use extra caution.\n\nSecure outdoor objects.
 END:VEVENT
 END:VCALENDAR
