@@ -1,12 +1,5 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//BTVWeather//EN
-BEGIN:VEVENT
-UID:14e57288b6d8d79261f7c2cf0fc30366b7596e40cce02d619eeb26fda6711a14@btv-weather
-DTSTAMP:20261224T183700Z
-DTSTART:20261224T183700Z
-DTEND:20261224T210000Z
-SUMMARY:Wind Advisory - Northern St. Lawrence\; Eastern Clinton\; Southeastern St. Lawrence\; Eastern Essex\; Southwestern St. Lawrence\; Grand Isle\; Western Franklin\; Orleans\; Essex\; Western Chittenden\; Caledonia\; Washington\; Western Addison\; Orange\; Western Rutland\; Eastern Addison\; Eastern Rutland\; Western Windsor\; Eastern Windsor
-DESCRIPTION:Wind Advisory issued December 24 at 1:37PM EST until December 24 at 4:00PM EST by NWS Burlington VT\nArea: Northern St. Lawrence\; Eastern Clinton\; Southeastern St. Lawrence\; Eastern Essex\; Southwestern St. Lawrence\; Grand Isle\; Western Franklin\; Orleans\; Essex\; Western Chittenden\; Caledonia\; Washington\; Western Addison\; Orange\; Western Rutland\; Eastern Addison\; Eastern Rutland\; Western Windsor\; Eastern Windsor\nStarts: 2026-12-24T13:37:00-05:00\nEnds: 2026-12-24T16:00:00-05:00\n\nSummary:\n* WHAT...South winds 15 to 25 mph with gusts up to 50 mph.\n\n* WHERE...Much of northern New York and Vermont\n\n* WHEN...Until 4 PM EST this afternoon.\n\n* IMPACTS...Gusty winds will blow around unsecured objects. Tree\nlimbs could be blown down and a few power outages may result.\n\n* ADDITIONAL DETAILS...The highest wind gusts are beginning to\nsubside. Sporadic gusty winds may be possible for a few more hours.\n\nInstructions:\nWinds this strong can make driving difficult\, especially for high\nprofile vehicles. Use extra caution.\n\nSecure outdoor objects.
-END:VEVENT
+
 END:VCALENDAR
