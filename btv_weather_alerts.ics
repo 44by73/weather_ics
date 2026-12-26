@@ -1,12 +1,5 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//BTVWeather//EN
-BEGIN:VEVENT
-UID:76a3561539a0f6a43684add4227ef2472f16a62030ce32d69384a1efe83b5600@btv-weather
-DTSTAMP:20261225T225500Z
-DTSTART:20261225T225500Z
-DTEND:20261226T060000Z
-SUMMARY:Flood Warning - Chittenden\, VT
-DESCRIPTION:Flood Warning issued December 25 at 5:55PM EST until December 26 at 1:00AM EST by NWS Burlington VT\nArea: Chittenden\, VT\nStarts: 2026-12-25T17:55:00-05:00\nEnds: 2026-12-26T01:00:00-05:00\n\nSummary:\n...The Flood Warning is extended for the following rivers in\nVermont...\n\nWinooski River At Essex Junction affecting Chittenden County.\n\nFor the Winooski River...including Essex Junction...Minor flooding is\nforecast.\n\n* WHAT...Minor flooding is occurring and will continue to recede\ntonight.\n\n* WHERE...Winooski River at Essex Junction.\n\n* WHEN...Until late tonight\n\n* ADDITIONAL DETAILS...\n- At 5:30 PM EST Friday the stage was 12.9 feet.\n- Bankfull stage is 10.0 feet.\n- Forecast...The river is expected to fall below flood stage later\ntonight and continue falling to below Bankfull stage by Saturday\nmorning.\n- Flood stage is 12.0 feet.\n- Flood History...This crest compares to a previous crest of 13.0\nfeet on 08/06/1989.\n- http://www.weather.gov/safety/flood\n\nInstructions:\nTurn around\, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued late tonight at 100 AM EST.
-END:VEVENT
+
 END:VCALENDAR
