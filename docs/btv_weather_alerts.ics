@@ -2,11 +2,11 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//BTVWeather//EN
 BEGIN:VEVENT
-UID:fe191e3f5be80d9e6a4ad8126119c72251f1cda7b2276e11219c885d60753094@btv-weather
-DTSTAMP:20261228T063000Z
-DTSTART:20261228T150000Z
+UID:09456c186f7eb5e35a5c8502b4058a9f5eb58e817ddeeadfbbbaf4b20a3bc4ef@btv-weather
+DTSTAMP:20261228T184400Z
+DTSTART:20261228T184400Z
 DTEND:20261230T000000Z
 SUMMARY:Winter Weather Advisory - Grand Isle\; Western Chittenden
-DESCRIPTION:Winter Weather Advisory issued December 28 at 1:30AM EST until December 29 at 7:00PM EST by NWS Burlington VT\nArea: Grand Isle\; Western Chittenden\nStarts: 2026-12-28T10:00:00-05:00\nEnds: 2026-12-29T19:00:00-05:00\n\nSummary:\n* WHAT...Snow expected. Total snow accumulations up to 5 inches.\nWinds gusting 35 to 45 mph\, tonight.\n\n* WHERE...Grand Isle and Western Chittenden Counties.\n\n* WHEN...From 10 AM this morning to 7 PM EST Tuesday.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions will impact the Tuesday commutes. Gusty winds could\nbring down tree branches and lead to additional power outages..\n\nInstructions:\nSlow down and use caution while traveling. For the latest on road\nconditions in Vermont\, visit https://newengland511.org and for New\nYork\, visit https://511ny.org.\n\nSnowfall amounts will be dependent on elevation with more snow\nexpected across higher terrain. Watch for rapidly changing road\nconditions if traveling in mountainous terrain.
+DESCRIPTION:Winter Weather Advisory issued December 28 at 1:44PM EST until December 29 at 7:00PM EST by NWS Burlington VT\nArea: Grand Isle\; Western Chittenden\nStarts: 2026-12-28T13:44:00-05:00\nEnds: 2026-12-29T19:00:00-05:00\n\nSummary:\n* WHAT...Snow expected. Total snow accumulations between 2 and 5\ninches. Winds gusting as high as 45 mph\, especially in lakeshore\ncommunities.\n\n* WHERE...Grand Isle and Western Chittenden Counties.\n\n* WHEN...Until 7 PM EST Tuesday.\n\n* IMPACTS...Plan on slippery road conditions. The hazardous\nconditions will impact the Tuesday commutes. Gusty winds could\nbring down tree branches and lead to additional power outages.\n\n* ADDITIONAL DETAILS...Rain today will change over to snow overnight\ntonight. Strong winds could also lead to reduced visibilities at\ntimes.\n\nInstructions:\nSlow down and use caution while traveling. For the latest on road\nconditions in Vermont\, visit https://newengland511.org and for New\nYork\, visit https://511ny.org.
 END:VEVENT
 END:VCALENDAR
