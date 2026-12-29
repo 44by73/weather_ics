@@ -1,12 +1,5 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//BTVWeather//EN
-BEGIN:VEVENT
-UID:d4a5ca371c364bf721a3ea06fe4c3506f9cc727a9a78e708b62f842ac6d02040@btv-weather
-DTSTAMP:20261229T062900Z
-DTSTART:20261229T062900Z
-DTEND:20261230T000000Z
-SUMMARY:Winter Weather Advisory - Eastern Essex\; Southwestern St. Lawrence\; Grand Isle\; Western Franklin\; Orleans\; Western Chittenden\; Lamoille\; Washington\; Orange\; Eastern Franklin\; Eastern Chittenden\; Eastern Addison\; Eastern Rutland\; Western Windsor
-DESCRIPTION:Winter Weather Advisory issued December 29 at 1:29AM EST until December 29 at 7:00PM EST by NWS Burlington VT\nArea: Eastern Essex\; Southwestern St. Lawrence\; Grand Isle\; Western Franklin\; Orleans\; Western Chittenden\; Lamoille\; Washington\; Orange\; Eastern Franklin\; Eastern Chittenden\; Eastern Addison\; Eastern Rutland\; Western Windsor\nStarts: 2026-12-29T01:29:00-05:00\nEnds: 2026-12-29T19:00:00-05:00\n\nSummary:\n* WHAT...Snow. Additional snow accumulations between 2 and 4 inches\nfor a storm total of 2 to 8 inches. Winds gusting as high as 45\nmph.\n\n* WHERE...In New York\, Southwestern St. Lawrence County and eastern\nEssex County. In Vermont\, Orange\, Washington\, Orleans\, and Western\nFranklin Counties\, as well as the spine of the Green Mountains.\n\n* WHEN...Until 7 PM EST this evening.\n\n* IMPACTS...Travel could be difficult. The hazardous conditions will\nimpact the morning and evening commutes. Roads\, especially bridges\nand overpasses\, will likely become slick and hazardous. Strong\nwinds combined with snow could lead to downed trees and isolated to\nscattered power outages.\n\nInstructions:\nSlow down and use caution while traveling. For the latest on road\nconditions in Vermont\, visit https://newengland511.org and for New\nYork\, visit https://511ny.org.
-END:VEVENT
+
 END:VCALENDAR
