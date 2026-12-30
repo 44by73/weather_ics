@@ -1,5 +1,12 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//BTVWeather//EN
-
+BEGIN:VEVENT
+UID:8490083647a94283d0dd775e1c2c0c0f5d1a3088695124060b1056b36d107212@btv-weather
+DTSTAMP:20261230T103300Z
+DTSTART:20261230T103300Z
+DTEND:20261230T140000Z
+SUMMARY:Special Weather Statement - Western Essex\; Eastern Essex\; Western Franklin\; Orleans\; Essex\; Western Chittenden\; Lamoille\; Caledonia\; Washington\; Western Addison\; Orange\; Western Rutland\; Eastern Franklin\; Eastern Chittenden\; Eastern Addison\; Eastern Rutland\; Western Windsor\; Eastern Windsor
+DESCRIPTION:Special Weather Statement issued December 30 at 5:33AM EST by NWS Burlington VT\nArea: Western Essex\; Eastern Essex\; Western Franklin\; Orleans\; Essex\; Western Chittenden\; Lamoille\; Caledonia\; Washington\; Western Addison\; Orange\; Western Rutland\; Eastern Franklin\; Eastern Chittenden\; Eastern Addison\; Eastern Rutland\; Western Windsor\; Eastern Windsor\nStarts: 2026-12-30T05:33:00-05:00\nEnds: 2026-12-30T09:00:00-05:00\n\nSummary:\nLight snow\, occasionally mixed in with some freezing drizzle\, is\nslowly advancing east into Vermont. Poor visibility and\naccumulations on roads will result in slippery travel this\nmorning. Take some extra time to get to work and leave plenty of\nspace to come to a stop.\n\nInstructions:\nNo additional instructions.
+END:VEVENT
 END:VCALENDAR
